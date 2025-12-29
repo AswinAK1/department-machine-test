@@ -1,4 +1,3 @@
-// src/pages/AddDepartment.jsx
 import { useState } from "react";
 import { addDepartment } from "../api/axios";
 import { useNavigate } from "react-router-dom";
@@ -24,7 +23,6 @@ export default function AddDepartment() {
           Add Department
         </h3>
 
-        {/* Department Name */}
         <div className="mb-4">
           <label className="block text-sm font-medium text-gray-600 mb-1">
             Department Name
@@ -38,7 +36,6 @@ export default function AddDepartment() {
           />
         </div>
 
-        {/* Description */}
         <div className="mb-6">
           <label className="block text-sm font-medium text-gray-600 mb-1">
             Description
@@ -52,7 +49,6 @@ export default function AddDepartment() {
           />
         </div>
 
-        {/* Actions */}
         <div className="flex gap-3">
           <button
             type="button"

@@ -22,7 +22,6 @@ export default function Departments() {
 
   return (
     <div className="min-h-screen bg-linear-to-br from-gray-100 to-gray-200 p-6">
-      {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-6">
         <h2 className="text-3xl font-bold text-gray-800">
           Departments
@@ -36,7 +35,6 @@ export default function Departments() {
         </button>
       </div>
 
-      {/* Cards */}
       <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3">
         {departments.map((dept) => (
           <div
@@ -70,7 +68,6 @@ export default function Departments() {
         ))}
       </div>
 
-      {/* Empty State */}
       {departments.length === 0 && (
         <div className="text-center text-gray-500 mt-16">
           No departments found.
